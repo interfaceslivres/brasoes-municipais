@@ -43,9 +43,9 @@ O lema recorda a condição de entreposto que deu origem à povoação, pouso do
 
 | Bandeira | Estandarte |
 |:---:|:---:|
-| <img src="svg/bandeira%20bras%C3%A3o.svg" width="300" alt="Bandeira"> | <img src="svg/estandarte.svg" width="220" alt="Estandarte"> |
+| <img src="svg/bandeira%20listras%20convencional.svg" width="300" alt="Bandeira"> | <img src="svg/estandarte.svg" width="220" alt="Estandarte"> |
 
-A pasta também traz uma variante de bandeira em listras (`bandeira listras convencional`), com os mesmos esmaltes.
+A pasta também traz uma variante de bandeira com as figuras do escudo (`bandeira brasão`), com os mesmos esmaltes.
 
 ## Arquivos
 
