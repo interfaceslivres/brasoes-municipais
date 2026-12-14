@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 451.087 316.996">
+  <defs>
+    <style>
+      .cls-1{fill:#d0b156}
+      .cls-2{fill:#51a445}
+      .cls-3{fill:#2e6c94}
+    </style>
+  </defs>
+  <title>Asset 3</title>
+  <g id="Camada_1" data-name="Camada 1">
+    <rect x="0.172" y="0" width="450.839" height="316.996" class="cls-1"/>
+    <g>
+      <rect x="0.152" y="55.046" width="450.783" height="27.13" class="cls-2"/>
+      <rect x="0" y="234.82" width="451.087" height="27.131" class="cls-2"/>
+    </g>
+    <rect x="0.228" y="115.364" width="450.783" height="86.268" class="cls-3"/>
+  </g>
+</svg>
